@@ -1,6 +1,4 @@
 
-https://drive.google.com/drive/folders/1cctV2n6Itrv_LS6a-AXmx03TFosvCGWe
-
 <div align="center">
 
 <!-- Animated Header -->
@@ -39,7 +37,7 @@ class AboutMe
     public string $role     = "Executive Laravel / PHP Backend Developer";
     public string $company  = "Softvence Agency (Betopia Group), Dhaka, Bangladesh";
     public string $location = "Faridpur, Bangladesh 🇧🇩";
-    public string $projects = 15+; // delivered & counting
+    public string $projects = 20+; // delivered & counting
 
     /** @var string[] */
     public array $currentlyDoing = [
